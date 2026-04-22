@@ -1,0 +1,119 @@
+
+         /* Custom Theme Colors */
+         :root {
+          --royal-blue: #4169E1;
+          --lightning-yellow: #FFD700;
+          --light-grey: #f8f9fa;
+      }
+
+      /* Navbar Styling */
+      .navbar {
+          background-color: var(--royal-blue);
+      }
+      .navbar-brand, .nav-link {
+          color: var(--lightning-yellow) !important;
+      }
+      .nav-link:hover {
+          color: var(--light-grey) !important;
+      }
+
+      /* Dashboard Sections */
+      .dashboard-header {
+          background-color: var(--royal-blue);
+          color: var(--lightning-yellow);
+          padding: 20px;
+      }
+
+      .container {
+          background: linear-gradient(rgba(29, 38, 113, 0.8), rgba(195, 183, 55, 0.8));
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: cover;
+          min-height: auto;
+          max-width: 100%;
+          padding: 20px;
+      }
+
+      .dashboard-section {
+          margin-top: 30px;
+      }
+
+      .btn-primary {
+          background-color: var(--royal-blue);
+          border-color: var(--royal-blue);
+          margin-bottom: 10px;
+          font-size: 20px;
+          font-weight: 700;
+      }
+      .btn-primary:hover {
+          background-color: var(--lightning-yellow);
+          border-color: var(--lightning-yellow);
+          color: var(--royal-blue);
+      }
+
+      h2 {
+          color: white;
+      }
+
+      .borrowbox {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding: 3px;
+          background-color: rgba(255, 255, 255, 0.9);
+          box-shadow: 0px 30px 50px 0px rgba(0, 0, 0, 0.2);
+          border-radius: 15px;
+          margin: 50px auto;
+          width: 60%;
+          max-width: 800px;
+          margin-top: 10px;
+      }
+
+      .borrowform {
+          text-align: center;
+          width: 100%;
+      }
+
+      .borrowform label {
+          font-size: 20px;
+          margin-bottom: 10px;
+          display: block;
+          font-weight: 700;
+      }
+
+      .borrowform .file-input {
+      display: none;
+      }
+
+      .custom-file-upload{
+          display: inline-block;
+          cursor: pointer;
+          background-color:  #35424a;
+          color: white;
+          padding: 10px 20px;
+          border-radius: 10px;
+          font-size: 16px;
+          transition: background-color 0.3s ease;
+          text-align: center;
+          margin: 20px auto;
+          width: 100%;
+          max-width: 600px;
+          font-weight: 600;
+          border: none;
+          outline: none;
+      }
+
+      .upload-icon {
+          margin-right: 8px;
+      }
+
+      .custom-file-upload:hover {
+          background-color: #3745c3;
+      }
+      .nav-link {
+          padding: 10px 20px;
+          background-color: red;
+          color: white;
+          border-radius: 10px;
+          margin-right: 6px;
+      }
